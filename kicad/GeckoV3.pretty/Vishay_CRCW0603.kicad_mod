@@ -1,0 +1,156 @@
+(footprint "Vishay_CRCW0603"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" ""
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "59f9e9b7-548a-41fb-94b7-1548c82d1729")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "Vishay_CRCW0603"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "ad17cde4-c9d8-4a01-95d4-018ad25df5c3")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "98d849ff-9b29-4c17-ad0a-b28fdbccd538")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6dbb23d6-2007-4c4a-ad1a-b168faf86679")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -1.275 -0.925)
+		(end 1.275 -0.925)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "bd3372f5-fe68-4478-aa38-9e47ea9f7ddd")
+	)
+	(fp_line
+		(start -1.275 0.925)
+		(end -1.275 -0.925)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "4e7a6fc1-9f5c-4f8c-bdd8-56f8eb380faa")
+	)
+	(fp_line
+		(start 1.275 -0.925)
+		(end 1.275 0.925)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "c6ec97ea-7626-4314-a279-85397fca9f50")
+	)
+	(fp_line
+		(start 1.275 0.925)
+		(end -1.275 0.925)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "8afad160-b3a4-4a7d-bb65-585523daa52a")
+	)
+	(fp_line
+		(start -0.775 -0.425)
+		(end 0.775 -0.425)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "411000cb-dce0-42a9-a881-281c967486ca")
+	)
+	(fp_line
+		(start -0.775 0.425)
+		(end -0.775 -0.425)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "2fd64333-b522-42be-b698-3965572cbe04")
+	)
+	(fp_line
+		(start 0.775 -0.425)
+		(end 0.775 0.425)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "4e5950a6-750c-4e95-83b0-d6b2eefc68b0")
+	)
+	(fp_line
+		(start 0.775 0.425)
+		(end -0.775 0.425)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "c3ae1e3b-07b3-4e3f-ba2b-4ed2081916bc")
+	)
+	(pad "1" smd rect
+		(at -0.75 0)
+		(size 0.75 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "dc75dc58-6c3e-4af3-954d-7b847699653b")
+	)
+	(pad "2" smd rect
+		(at 0.75 0)
+		(size 0.75 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "f66d039e-fd6f-4205-93ac-1ec96307f982")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/GeckoV3.3dshapes/Vishay_CRCW0603.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

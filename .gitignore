@@ -1,0 +1,17 @@
+# KiCad local settings, locks, and backups
+*.kicad_prl
+.~lock.*
+*-backups/
+*.bak
+*.bck
+_autosave-*
+fp-info-cache
+
+# Generated review and manufacturing files
+/reports/
+/exports/
+/fabrication/
+
+# OS metadata
+Thumbs.db
+.DS_Store
