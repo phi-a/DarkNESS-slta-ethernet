@@ -22,7 +22,7 @@ Each of the four data pairs takes the same path. J1 also brings over the PHY-sid
 
 ## Key components
 
-| Ref. | Part or value | Why it’s here |
+| Ref. | Part | Use |
 | --- | --- | --- |
 | J1 | Ten solder pins at the native J1400 pad locations | Reuses the sLTA footprint for all four pairs, the center-tap supply, and the termination return. |
 | J2 | Harwin Gecko G125-MH11005L3P | Gives the harness a right-angle mating interface so the cable can exit along the board plane. |
