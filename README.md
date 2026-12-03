@@ -31,6 +31,12 @@ Each of the four data pairs takes the same path. J1 also brings over the PHY-sid
 | R101–R104, C101 | 75 Ω, 1% per branch; 1 nF, 2 kV, X7R | Terminates cable-side common-mode signals through a shared node with a capacitive return to sLTA ground. |
 | H1–H2 | Insulated M1.4 supports (proposed) | Reuses the former MagJack shell-hole locations for mechanical support without bonding to the parent shield. |
 
+## PCB routing
+
+[![V3 PCB routing on front copper, the inner signal layer, and back copper, with pairs A through D color-coded](docs/v3-routing.svg)](docs/v3-routing.svg)
+
+The front layer carries most of the routing from the sLTA pins to the transformers. Pairs B and D use the inner signal layer (In2.Cu); the back layer shows the choke-to-Gecko fanout. The views share the same orientation so the vias and through-hole pads line up. Open the [KiCad layout](kicad/gecko-ethernet-breakout.kicad_pcb) to inspect the other nets and copper pours.
+
 ## Review the design
 
 1. **[Schematic](docs/v3-schematic.pdf):** Follow all four pairs from J1 to J2. Check pair polarity, transformer pin mapping, center taps, and ground separation. Use the native J1400 PCB pad numbers and the viewing convention on the schematic when checking the mating pinout.
