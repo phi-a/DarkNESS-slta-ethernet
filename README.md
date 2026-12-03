@@ -1,6 +1,6 @@
 # DarkNESS sLTA Ethernet daughterboard
 
-## The problem
+## Purpose
 
 The DarkNESS detector readout board (sLTA) uses a MagJack that combines the Ethernet connector and magnetics. The payload harness needs to mate parallel to the board. A low-profile connector solves the fit problem, but it does not replace the MagJack’s isolation and filtering.
 
@@ -12,7 +12,7 @@ V3 solders into the original J1400 footprint and moves those electrical function
 
 *Outward face shown. The common-mode chokes and cable-side termination are on the underside. The 3D component models are simplified.*
 
-## How it works
+## Required Interfaces
 
 ```text
 sLTA J1400 → J1 solder pins → isolation transformers → common-mode chokes → J2 Gecko → harness
@@ -37,7 +37,7 @@ Each of the four data pairs takes the same path. J1 also brings over the PHY-sid
 
 The front layer carries most of the routing from the sLTA pins to the transformers. Pairs B and D use the inner signal layer (In2.Cu); the back layer shows the choke-to-Gecko fanout. The views share the same orientation so the vias and through-hole pads line up. Open the [KiCad layout](kicad/gecko-ethernet-breakout.kicad_pcb) to inspect the other nets and copper pours.
 
-## Review the design
+## Review Links
 
 1. **[Schematic](docs/v3-schematic.pdf):** Follow all four pairs from J1 to J2. Check pair polarity, transformer pin mapping, center taps, and ground separation. Use the native J1400 PCB pad numbers and the viewing convention on the schematic when checking the mating pinout.
 2. **[KiCad layout](kicad/gecko-ethernet-breakout.kicad_pcb):** Check the six-layer stackup, 100 Ω differential target, and pin transitions. The checked-in rules limit mismatch to 0.05 mm within each of twelve local pair sections. That check does not establish end-to-end skew or as-built impedance.
