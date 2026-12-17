@@ -23,3 +23,17 @@
 (rule "V3 ETH_MXB skew" (condition "A.inDiffPair('/ETH_MXB')") (constraint skew (max 0.05mm)))
 (rule "V3 ETH_MXC skew" (condition "A.inDiffPair('/ETH_MXC')") (constraint skew (max 0.05mm)))
 (rule "V3 ETH_MXD skew" (condition "A.inDiffPair('/ETH_MXD')") (constraint skew (max 0.05mm)))
+
+(rule "Keep via drills clear of surface mount lands"
+  (condition "A.Type == 'Via' && B.Type == 'Pad' && B.Pad_Type == 'SMD'")
+  (constraint physical_hole_clearance (min 0.10mm)))
+
+# DRG-00182 sheet 4. Only the end pads and the two barbed slots within J2.
+# Keep 0.50 mm to the board perimeter, all routes, zones and other copper.
+(rule "J2 fixed end pads to internal latch slots"
+  (condition "A.Type == 'Pad' && B.Type == 'Pad' && A.memberOfFootprint('J2') && B.memberOfFootprint('J2') && !B.isPlated() && (A.Pad_Number == '1' || A.Pad_Number == '5' || A.Pad_Number == '6' || A.Pad_Number == '10')")
+  (constraint edge_clearance (min 0.275mm)))
+
+(rule "V3.2V PHY to cable copper"
+  (condition "((A.NetName == '/MDI_*' || A.NetName == '/PHY_AVDD0_CT' || A.NetName == '/P10_SLTA_GND') && (B.NetName == '/MAG_*' || B.NetName == '/ETH_MX*' || B.NetName == '/LINE_CT_*' || B.NetName == '/CABLE_TERM_STAR' || B.NetName == '/PC2_GND')) || ((A.NetName == '/MAG_*' || A.NetName == '/ETH_MX*' || A.NetName == '/LINE_CT_*' || A.NetName == '/CABLE_TERM_STAR' || A.NetName == '/PC2_GND') && (B.NetName == '/MDI_*' || B.NetName == '/PHY_AVDD0_CT' || B.NetName == '/P10_SLTA_GND'))")
+  (constraint clearance (min 0.30mm)))

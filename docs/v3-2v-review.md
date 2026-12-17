@@ -1,18 +1,18 @@
 # V3.2 engineering change report
 
-15 December 2026 · [Open the straight-locking variant](../variants/V3.2-vertical/README.md) · [Assembly study](../variants/V3.2-vertical/mechanical/README.md) · [Verification files](v3-2-checks/)
+15 December 2026 · [Assembly instructions](assembly.md) · [Assembly study](../mechanical/README.md) · [Verification files](v3-2-checks/)
 
-The board uses a straight locking Gecko. This review records the original cut-pin study. The [stock-pin assembly](../variants/V3.2-vertical/stock-pins/README.md) uses the same board geometry and assigns each of the ten pins its own reference. Hardware testing remains open.
+The board uses a straight locking Gecko. This review records the original cut-pin study. The [stock-pin assembly](../assembly/README.md) uses the same board geometry and assigns each of the ten pins its own reference. Hardware testing remains open.
 
 ## Review decisions
 
 | Finding | Action and evidence | Remaining acceptance |
 | --- | --- | --- |
-| F1 · Reversal | [Installation hold point](../variants/V3.2-vertical/README.md#assembly-hold-point) and drawing require both guides through both boards before pin entry. Parent connector identified by part and location. | Verify a reversed presentation cannot descend in the actual fixture. Check J1400.9–10 resistance against the unpowered pre-removal record. |
-| F2 · Attachment | Revised removable jig and [separate carrier, hard-pin and foot models](../variants/V3.2-vertical/mechanical/README.md). Checked the proposed contact surfaces against projected native pad, track and via data. | Prove fixture release, cut length, all ten pins together, retention, hidden joint quality, cleaning, mating loads, cycling and actual parent fit. |
+| F1 · Reversal | [Installation hold point](assembly.md#assembly-hold-point) and drawing require both guides through both boards before pin entry. Parent connector identified by part and location. | Verify a reversed presentation cannot descend in the actual fixture. Check J1400.9–10 resistance against the unpowered pre-removal record. |
+| F2 · Attachment | Revised removable jig and [separate carrier, hard-pin and foot models](../mechanical/README.md). Checked the proposed contact surfaces against projected native pad, track and via data. | Prove fixture release, cut length, all ten pins together, retention, hidden joint quality, cleaning, mating loads, cycling and actual parent fit. |
 | F3 · Space | Owner confirmed vertical clearance. Keep the straight locking G125-MV11005L1P with G125-2041096L0 housing. | Check actual harness bend, extraction and latch access. Resolve the supplied Draft A ICD's right-angle G125-MH11005L3P before release. |
 | F4 · Routing | Both crossing checks reach zero. Every new supply trace and via ring stays at X ≥ 107.000. Existing transformer lands extend to X = 106.800. | Measure supply noise and common-mode behavior on the bench. |
-| F5 · Bypass | C102 = 100 nF and C103 = 1 nF between pins 9 and 10 on the outward side. [Schematic](v3-2v-schematic.pdf) and [BOM](../variants/V3.2-vertical/BOM.csv) agree. | Validate the two trial values with the PHY owner and A/B measurements. |
+| F5 · Bypass | C102 = 100 nF and C103 = 1 nF between pins 9 and 10 on the outward side. [Schematic](v3-2v-schematic.pdf) and [BOM](../kicad/BOM.csv) agree. | Validate the two trial values with the PHY owner and A/B measurements. |
 | F6 · Separation | A 0.30 mm same-layer domain clearance rule applies on all six layers. No exceptions were added. Both rule challenges failed as expected. | Obtain the system isolation specification and verify creepage, insulation, C101 suitability and test criteria. |
 | F7 · Thickness | One 1.60 ±0.10 mm finished-thickness requirement appears in F.Fab, schematic and fabrication notes. The six-layer stack is unchanged. | Obtain the vendor's finished stack and slot capability, measure samples at J2 and demonstrate full engagement of both barbs. |
 
@@ -36,7 +36,7 @@ Compared with the exact native V3.1V PCB in the supplied archive, all 17 origina
 - The supply uses In3 through the gaps at Y = 99.650, 104.125, 108.375 and 112.625. Its four new vias are at (107.275, 99.650), (108.125, 104.125), (108.125, 108.375) and (108.125, 112.625). The old In2 feed and fifth supply via are gone. The original transformer pads stay where the footprint requires them.
 - LINE_CT_A's first via moved to (112.950, 103.050). LINE_CT_B now runs on B.Cu from (112.300, 107.250) to R102, passing around C101 and J1.4. LINE_CT_C stays on In3 with vias at (112.700, 111.950) and (115.700, 113.100). The lower star via moved to (113.250, 111.455), and one ground stitch moved to (113.520, 104.720).
 - C102 and C103 use project-local TDK C1005 lands at (119.050, 116.220) and (119.050, 115.200). Their ground and supply pads share 0.36 mm F.Cu connections directly to J1.10 and J1.9. To the nearer capacitor, centerline runs are 2.447 mm for return and 2.894 mm for supply with no via. C102 adds 1.020 mm per leg. The version silk moved to (103.05, 116.00). The J1 STEP shows the 7.491 mm study length. The CAD pin map and drilled footprint did not change.
-- The [F.Fab thickness callout](../variants/V3.2-vertical/gecko-ethernet-breakout.kicad_pcb) is centered at (110.8, 126). At (110.8, 122), Dwgs.User records the assembly hold point. The new domain rule is in [the project rules](../variants/V3.2-vertical/gecko-ethernet-breakout.kicad_dru). The previous local J2 slot allowances remain.
+- The [F.Fab thickness callout](../kicad/gecko-ethernet-breakout.kicad_pcb) is centered at (110.8, 126). At (110.8, 122), Dwgs.User records the assembly hold point. The new domain rule is in [the project rules](../kicad/gecko-ethernet-breakout.kicad_dru). The previous local J2 slot allowances remain.
 
 ![Aligned views of the six copper layers with the PHY supply in red](v3-2-layers.png)
 
@@ -55,7 +55,7 @@ Compared with the exact native V3.1V PCB in the supplied archive, all 17 origina
 | V3.1V | 0.2387 | 0.2005 | 0.2387 | 0.2387 | 0.2005 | 0.2387 |
 | V3.2 | 0.3121 | 0.3005 | 0.3121 | 0.3100 | 0.3005 | 0.3100 |
 
-**Mechanical corrections.** A fully reversed J1 maps pin n to 11−n. Rotating about (118.542, 108.001) puts the nearest board edge at X = 115.494. The posts at X = 113.970 could miss it. Both guides therefore have to engage both boards before descent. The original carrier suggestion also underestimated the rotated C101 lands. The [mechanical study](../variants/V3.2-vertical/mechanical/README.md) gives the revised relief, load path and tolerances. The [STEP results](v3-2-checks/shape-check.txt) and [parent projections](v3-2-checks/seats.txt) are nominal CAD checks. Actual populated-parent fit and equal sharing of mating load across pins have not been demonstrated.
+**Mechanical corrections.** A fully reversed J1 maps pin n to 11−n. Rotating about (118.542, 108.001) puts the nearest board edge at X = 115.494. The posts at X = 113.970 could miss it. Both guides therefore have to engage both boards before descent. The original carrier suggestion also underestimated the rotated C101 lands. The [mechanical study](../mechanical/README.md) gives the revised relief, load path and tolerances. The [STEP results](v3-2-checks/shape-check.txt) and [parent projections](v3-2-checks/seats.txt) are nominal CAD checks. Actual populated-parent fit and equal sharing of mating load across pins have not been demonstrated.
 
 ## Electrical basis and bench disposition
 

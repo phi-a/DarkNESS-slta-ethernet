@@ -1,6 +1,6 @@
 # V3.2 cut-pin and support study
 
-**The prototype uses [Mill-Max 5137 pins](../stock-pins/README.md).** This study covers cut pins and the optional carrier. Its 5.391 mm stop is too shallow for the 6.020 mm stock tails below the daughterboard. Both configurations require [both guides to engage before any pin enters the sLTA](../README.md#assembly-hold-point).
+**The prototype uses [Mill-Max 5137 pins](../assembly/README.md).** This study covers cut pins and the optional carrier. Its 5.391 mm stop is too shallow for the 6.020 mm stock tails below the daughterboard. Both configurations require [both guides to engage before any pin enters the sLTA](../docs/assembly.md#assembly-hold-point).
 
 ![Dimensioned outward plan, J1 carrier and vertical pin section](fit-study.png)
 

@@ -1,11 +1,10 @@
-# Preserve the exact bytes of the approved KiCad source package.
-kicad/** -text
-
 # Preserve the exact KiCad and BOM bytes used for the V3.2 stock-pin assembly.
-variants/V3.2-vertical/stock-pins/kicad/** -text whitespace=cr-at-eol
+kicad/** -text whitespace=cr-at-eol
 docs/v3-2-assembly-bom.csv -text whitespace=cr-at-eol
 
 # Keep exported solid models byte-for-byte and omit generated drawing diffs.
-variants/V3.2-vertical/**/*.step binary
+kicad/**/*.step binary
+assembly/*.step binary
+mechanical/*.step binary
 docs/v3-2-checks/*.step binary
-variants/V3.2-vertical/mechanical/fit-study.svg -diff
+mechanical/fit-study.svg -diff
