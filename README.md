@@ -4,9 +4,9 @@ V3.2 brings one 1000BASE-T Ethernet link from the DarkNESS sLTA detector readout
 
 [KiCad 10 project](kicad/gecko-ethernet-breakout.kicad_pro) · [Schematic](kicad/gecko-ethernet-breakout.kicad_sch) · [PCB layout](kicad/gecko-ethernet-breakout.kicad_pcb) · [Assembly BOM](kicad/BOM.csv)
 
-![V3.2 outward face with the straight Gecko on the left, four transformers in the center and ten staggered pin heads on the right](docs/v3-2-board.png)
+![V3.2 top view showing the Gecko, four transformers and ten pin heads alongside the bottom view showing the pin tails, termination components and four chokes](docs/v3-2-board.png)
 
-*Outward face. The white dot beside J1 marks pin 1. The common-mode chokes and cable-side termination sit on the underside.*
+*Both faces are shown at the same scale. The white dot beside J1 marks pin 1 on top. Flip the board left to right to match the bottom view.*
 
 ## Required interfaces
 
