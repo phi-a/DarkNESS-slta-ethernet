@@ -37,7 +37,7 @@ Each pair runs from the sLTA PHY through a 1:1 transformer and a common-mode cho
 
 The board measures **24.09 × 18.50 mm**. The finished thickness target at J2 is **1.60 ± 0.10 mm** for the locking barbs. The nominal gap to the sLTA is **2.50 mm**.
 
-The KiCad project and BOM list the ten J1 pins individually as P1 through P10. Each reference matches the corresponding J1400 pin number. See the [pin map and fit model](assembly/README.md) and [installation instructions](docs/assembly.md#assembly-hold-point).
+The KiCad project and BOM list the ten J1 pins individually as P1 through P10. Each reference matches the corresponding J1400 pin number.
 
 1. **Fit the pins to the daughterboard.** Seat the heads flat on the outward face, hold the pins square and solder from the underside. Leave the tails untrimmed. At the nominal gap, they project about 1.43 mm beyond the top of the 2.091 mm sLTA board.
 2. **Align the boards with power off.** The MagJack is J1400 on the sLTA PCB and J19 on its schematic. Match J1 pin 1 to J1400 pin 1. Engage both insulating guides through H1 and H2 and the corresponding sLTA shell holes **before any J1 pin enters the sLTA**. A reversed board puts a transformer winding across the PHY supply.
@@ -50,12 +50,6 @@ The six-layer PCB targets 100 Ω differential impedance. The front and back laye
 [![Six copper layers viewed from the outward face, with the four Ethernet pairs, center-tap supply and return planes color-coded](docs/v3-2-layers.png)](docs/v3-2-layers.png)
 
 The [KiCad rules](kicad/gecko-ethernet-breakout.kicad_dru) require 0.30 mm clearance between PHY-side and cable-side copper on each layer and limit length mismatch to 0.05 mm per differential pair section.
-
-Run the checks from the repository root with KiCad 10 and Python installed.
-
-```sh
-python tools/check.py --project-dir variants/V3.2-vertical
-```
 
 KiCad 10.0.6 reported no ERC or DRC violations, unconnected pads or schematic-to-PCB differences. All 32 nets and 78 pin assignments matched. The largest local mismatch was 0.0376 mm.
 
