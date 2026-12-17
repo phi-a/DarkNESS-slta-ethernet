@@ -50,4 +50,4 @@ Run `python tools/check.py --project-dir variants/V3.2-vertical` from the reposi
 
 The [bare PCB ZIP](../../fabrication/V3.2V/DarkNESS-V3.2V-PCB.zip) contains the same copper, mask, legend, outline and drills for both pin assemblies. Use the [stock-pin project](stock-pins/README.md) for the prototype.
 
-**Cut-pin study only.** The [original assembly ZIP](../../fabrication/V3.2V/DarkNESS-V3.2V-assembly.zip), [build drawing](../../output/pdf/DarkNESS-V3.2V-build.pdf) and [guide study](mechanical/README.md) describe the earlier cut-to-length pins. Their cutting instructions and guide stop do not apply to the Mill-Max assembly.
+**Cut-pin study only.** The [original assembly ZIP](../../fabrication/V3.2V/DarkNESS-V3.2V-assembly.zip) and [guide study](mechanical/README.md) describe the earlier cut-to-length pins. Their cutting instructions and guide stop do not apply to the Mill-Max assembly.

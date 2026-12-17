@@ -11,6 +11,10 @@ fp-info-cache
 /reports/
 /exports/
 /fabrication/
+/output/
+
+# Local project notes
+/project-memory/
 
 # OS metadata
 Thumbs.db
