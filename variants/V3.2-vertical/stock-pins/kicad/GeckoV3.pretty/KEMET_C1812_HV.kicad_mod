@@ -1,0 +1,156 @@
+(footprint "KEMET_C1812_HV"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" ""
+		(at 0 0 0)
+		(layer "F.SilkS")
+		(uuid "518226ce-89cd-46f1-843e-04fe0f3c1029")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Value" "KEMET_C1812_HV"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "89602969-ec13-4f80-8938-99c0eb2d89d6")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "44a48588-0b3e-4dd5-939c-fff8e24e8ea5")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "199b76b1-3313-47db-91b6-6a848ea70ab7")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_line
+		(start -3 -2)
+		(end 3 -2)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "c479746e-d0da-42b1-bee3-9b259bbffd7f")
+	)
+	(fp_line
+		(start -3 2)
+		(end -3 -2)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "6f2e71ef-ea70-47aa-a872-6556f6ef3e41")
+	)
+	(fp_line
+		(start 3 -2)
+		(end 3 2)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "b2c6f3be-610e-4103-a8e4-769d35e4c6ef")
+	)
+	(fp_line
+		(start 3 2)
+		(end -3 2)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.CrtYd")
+		(uuid "a4dcdbc1-8254-4bbe-b02d-17722b3fb9fd")
+	)
+	(fp_line
+		(start -2.4 -1.75)
+		(end 2.4 -1.75)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "866b7671-277f-4ec1-a26c-00f1d0166b4e")
+	)
+	(fp_line
+		(start -2.4 1.75)
+		(end -2.4 -1.75)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "e58681bf-a342-49c9-b8d2-f7769481b3c0")
+	)
+	(fp_line
+		(start 2.4 -1.75)
+		(end 2.4 1.75)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "90a3594d-55b1-4049-be2d-e18de5f7707a")
+	)
+	(fp_line
+		(start 2.4 1.75)
+		(end -2.4 1.75)
+		(stroke
+			(width 0.12)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "dbab32f1-d940-41dc-ac56-443e1339bd3d")
+	)
+	(pad "1" smd rect
+		(at -2.049999 0)
+		(size 1.4 3.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "de3d73ac-777c-40a9-afe9-385f9743ad88")
+	)
+	(pad "2" smd rect
+		(at 2.049999 0)
+		(size 1.4 3.5)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 45)
+		(uuid "fd34ecc5-b6a5-4e6d-a711-31fa762de9f4")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/GeckoV3.3dshapes/KEMET_C1812_HV.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

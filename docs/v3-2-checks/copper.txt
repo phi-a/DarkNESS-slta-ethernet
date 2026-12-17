@@ -1,0 +1,60 @@
+Reference In1.Cu /P10_SLTA_GND connected polygons 1 area mm2 116.636
+Reference In1.Cu /PC2_GND connected polygons 1 area mm2 125.972
+Reference In4.Cu /P10_SLTA_GND connected polygons 1 area mm2 116.286
+Reference In4.Cu /PC2_GND connected polygons 1 area mm2 125.972
+Same-layer approximate edge gaps, mm. Circle discretization and KiCad fill rounding apply.
+F.Cu    0.312097 ('/P10_SLTA_GND', 'J1.10') ('/LINE_CT_D', 'via') (117.50236, 114.3238) (117.6129, 114.61567)
+In1.Cu  0.300500 ('/P10_SLTA_GND', 'pour') ('/LINE_CT_A', 'via') (113.33926, 102.66074) (113.12678, 102.87322)
+In2.Cu  0.312097 ('/P10_SLTA_GND', 'J1.10') ('/LINE_CT_D', 'via') (117.50236, 114.3238) (117.6129, 114.61567)
+In3.Cu  0.310000 ('/PHY_AVDD0_CT', 'trace') ('/CABLE_TERM_STAR', 'via') (113.04, 107.25) (113.35, 107.25)
+In4.Cu  0.300500 ('/P10_SLTA_GND', 'pour') ('/LINE_CT_A', 'via') (113.33926, 102.66074) (113.12678, 102.87322)
+B.Cu    0.310000 ('/MDI_B_N', 'via') ('/CABLE_TERM_STAR', 'C101.2') (112.49, 105.4175) (112.8, 105.4175)
+Minimum PHY supply X by feature {'trace': 107.165, 'via': 107.025, 'pad': 106.8}
+/PHY_AVDD0_CT planar mm 49.836
+/LINE_CT_A planar mm 8.9077
+/LINE_CT_B planar mm 13.1247
+/LINE_CT_C planar mm 6.3349
+/CABLE_TERM_STAR planar mm 18.8077
+/P10_SLTA_GND planar mm 5.7175
+Projected trace centerline outside the nearer assigned plane, length in mm
+Includes pad/via clearances, antipads and intentional transformer voids. Excludes vias and pads as conductors.
+F.Cu    /MAG_A_N          1.1579 of  3.3623  over other plane  0.0000
+F.Cu    /MAG_A_P          1.1275 of  3.3319  over other plane  0.0000
+F.Cu    /MAG_B_N          1.1273 of  5.1314  over other plane  0.0000
+F.Cu    /MAG_B_P          1.0749 of  5.1064  over other plane  0.0000
+F.Cu    /MAG_C_N          1.1386 of  2.2863  over other plane  0.0000
+F.Cu    /MAG_C_P          1.1824 of  2.2487  over other plane  0.0000
+F.Cu    /MAG_D_N          1.1579 of  3.1123  over other plane  0.0000
+F.Cu    /MAG_D_P          1.1275 of  3.0819  over other plane  0.0000
+F.Cu    /MDI_A_N          1.3361 of  9.4902  over other plane  0.0000
+F.Cu    /MDI_A_P          1.3860 of  9.5154  over other plane  0.0000
+F.Cu    /MDI_B_N          0.8650 of  0.8650  over other plane  0.0000
+F.Cu    /MDI_B_P          0.8650 of  0.8650  over other plane  0.0000
+F.Cu    /MDI_C_N          1.3430 of  9.3396  over other plane  0.0000
+F.Cu    /MDI_C_P          1.3970 of  9.3147  over other plane  0.0000
+F.Cu    /MDI_D_N          1.3449 of  9.9762  over other plane  0.0000
+F.Cu    /MDI_D_P          1.3979 of 10.0012  over other plane  0.0000
+F.Cu    /PHY_AVDD0_CT     5.9887 of  8.9817  over other plane  0.0000
+B.Cu    /ETH_MXA_N        0.6770 of 18.6972  over other plane  0.0000
+B.Cu    /ETH_MXA_P        0.7792 of 18.7141  over other plane  0.0000
+B.Cu    /ETH_MXB_N        0.4509 of  0.8669  over other plane  0.0000
+B.Cu    /ETH_MXB_P        0.4507 of  0.6034  over other plane  0.0000
+B.Cu    /ETH_MXC_N        0.6756 of 12.5480  over other plane  0.0000
+B.Cu    /ETH_MXC_P        0.6778 of 12.5795  over other plane  0.0000
+B.Cu    /ETH_MXD_N        0.4527 of  0.8487  over other plane  0.0000
+B.Cu    /ETH_MXD_P        0.4937 of  1.5109  over other plane  0.0000
+B.Cu    /MAG_A_N          0.4507 of  0.6034  over other plane  0.0000
+B.Cu    /MAG_A_P          0.4507 of  0.6034  over other plane  0.0000
+B.Cu    /MAG_B_N          0.4507 of  0.6034  over other plane  0.0000
+B.Cu    /MAG_B_P          0.4507 of  0.6034  over other plane  0.0000
+B.Cu    /MAG_C_N          0.4507 of  0.6034  over other plane  0.0000
+B.Cu    /MAG_C_P          0.4507 of  0.6034  over other plane  0.0000
+B.Cu    /MAG_D_N          0.4507 of  0.6034  over other plane  0.0000
+B.Cu    /MAG_D_P          0.4507 of  0.6034  over other plane  0.0000
+In2.Cu  /ETH_MXB_N        1.1275 of 12.4230  over other plane  0.0000
+In2.Cu  /ETH_MXB_P        1.2430 of 12.6897  over other plane  0.0000
+In2.Cu  /ETH_MXD_N        1.1260 of  9.4792  over other plane  0.0000
+In2.Cu  /ETH_MXD_P        1.1374 of  8.8187  over other plane  0.0000
+In2.Cu  /MDI_B_N          1.3020 of  9.5396  over other plane  0.0000
+In2.Cu  /MDI_B_P          1.3046 of  9.5649  over other plane  0.0000
+In3.Cu  /PHY_AVDD0_CT    17.3869 of 40.8543  over other plane  0.0000

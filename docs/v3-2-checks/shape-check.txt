@@ -1,0 +1,33 @@
+KiCad export 20 items, 190 pairs, 0 volumetric intersections []
+Nominal fit with blank parent coupon 32 items, 496 pairs, 0 volumetric intersections []
+plate C101 min nominal separation 0.5 mm
+plate R101 min nominal separation 0.575 mm
+plate R104 min nominal separation 0.475 mm
+plate R102 min nominal separation 0.925 mm
+plate R103 min nominal separation 0.925 mm
+plate J1.1 min nominal separation 0.06 mm
+plate J1.10 min nominal separation 0.06 mm
+foot J2 min nominal separation 1.125 mm
+foot L2 min nominal separation 1.32 mm
+foot L3 min nominal separation 2.95 mm
+C101 dummy min nominal separation 1.1 mm
+J2 dummy min nominal separation 1.1 mm
+L1 dummy min nominal separation 1.3 mm
+J1.1 dummy min nominal separation 0.1945 mm
+Projection beyond dummy TOP 0.8
+Recessed plate volume 107.2465 foot volume 16.3294
+carrier-pins-foot.step 12 solids, valid True
+J1-carrier.step 1 solids, valid True
+J1-pins.step 10 solids, valid True
+J2-foot.step 1 solids, valid True
+V3.2V-coupon-fit.step 99 solids, valid True
+Removable guide and flat stop 29 items, 406 pairs, 0 volumetric intersections []
+Installed jig seat to stop 5.391
+Guide distance to C101 0.7
+Guide distance to L2 0.9
+Guide distance to J2 0.7
+Guide distance to R101 0.955
+Guide distance to J1.1 0.05
+Guide distance to J1.10 0.05
+J1-removable-guide 1 solids, valid True
+V3.2V-guide-fit 96 solids, valid True

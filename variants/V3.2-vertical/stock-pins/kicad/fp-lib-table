@@ -1,0 +1,1 @@
+(fp_lib_table (version 7) (lib (name "GeckoV3") (type "KiCad") (uri "${KIPRJMOD}/GeckoV3.pretty") (options "") (descr "V3 project-local library")))

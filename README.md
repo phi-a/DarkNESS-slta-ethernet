@@ -1,53 +1,62 @@
-# DarkNESS sLTA Ethernet daughterboard
+# DarkNESS sLTA Ethernet daughterboard V3.2
 
-## Current KiCad revision: V3.2V
+V3.2 brings one 1000BASE-T Ethernet link from the DarkNESS sLTA detector readout board to a **straight, locking 10-contact Harwin Gecko**. The harness plugs in from above. The daughterboard fits the MagJack footprint at **J1400** and replaces the jack’s isolation, filtering and termination circuits.
 
-[Open the V3.2V KiCad 10 project](variants/V3.2-vertical/gecko-ethernet-breakout.kicad_pro) or see its [BOM](variants/V3.2-vertical/BOM.csv). V3.2V is the straight-locking bench candidate, with revised center-tap routing and two local bypass capacitors. The project includes its symbols, footprints, 3D models, and design rules. It is not a flight release.
+[KiCad 10 project](variants/V3.2-vertical/gecko-ethernet-breakout.kicad_pro) · [Schematic](variants/V3.2-vertical/gecko-ethernet-breakout.kicad_sch) · [PCB layout](variants/V3.2-vertical/gecko-ethernet-breakout.kicad_pcb) · [Assembly BOM](docs/v3-2-assembly-bom.csv)
 
-The rest of this page describes the original right-angle V3 baseline, which remains in [kicad/](kicad/).
+![V3.2 outward face with the straight Gecko on the left, four transformers in the center and ten staggered pin heads on the right](docs/v3-2-board.png)
 
+*Outward face. The white dot beside J1 marks pin 1. The common-mode chokes and cable-side termination sit on the underside.*
 
-## Purpose
+## Required interfaces
 
-The DarkNESS detector readout board (sLTA) uses a MagJack that combines the Ethernet connector and magnetics. The payload harness needs to mate parallel to the board. A low-profile connector solves the fit problem, but it does not replace the MagJack’s isolation and filtering.
+Each pair runs from the sLTA PHY through a 1:1 transformer and a common-mode choke to J2. The table lists the positive contact first in each pair.
 
-V3 solders into the original J1400 footprint and moves those electrical functions onto a daughterboard. It carries one 1000BASE-T link through a right-angle Harwin Gecko connector without changing the sLTA PCB.
+| Pair | J1400 / J1 (+, −) | Transformer | Choke | J2 Gecko (+, −) |
+| --- | --- | --- | --- | --- |
+| A | 1, 2 | T1 | L1 | 1, 2 |
+| B | 3, 6 | T2 | L2 | 4, 5 |
+| C | 4, 5 | T3 | L3 | 9, 10 |
+| D | 7, 8 | T4 | L4 | 6, 7 |
 
-[Read the schematic](docs/v3-schematic.pdf) · [KiCad project](kicad/gecko-ethernet-breakout.kicad_pro) · [PCB layout](kicad/gecko-ethernet-breakout.kicad_pcb)
-
-![Isometric view of the V3 board showing the Gecko mating face, four transformers, and J1400 solder pins](docs/v3-board.png)
-
-*Outward face shown. The common-mode chokes and cable-side termination are on the underside. The 3D component models are simplified.*
-
-## Required Interfaces
-
-```text
-sLTA J1400 → J1 solder pins → isolation transformers → common-mode chokes → J2 Gecko → harness
-```
-
-Each of the four data pairs takes the same path. J1 also brings over the PHY-side center-tap supply and the sLTA ground return for cable-side termination. The four cable-side center taps each connect through 75 Ω to a common node, which is capacitively coupled to sLTA ground. The Gecko’s PC2_GND contacts have no direct copper bond to sLTA ground.
+- **J1** follows the sLTA PCB numbering. Pin 9 supplies the PHY center taps. Pin 10 is the sLTA ground return. C102 and C103 bypass the supply at these two pins.
+- **J2** mates with the Harwin G125-2041096L0 cable housing. Looking down at the outward face with J2 on the left, contact 1 is at the lower right of J2. Contacts 3 and 8 share `PC2_GND`, which has no DC connection to sLTA ground on the daughterboard. This interface does not support PoE.
 
 ## Key components
 
-| Ref. | Part | Use |
+| Reference | Part | Use |
 | --- | --- | --- |
-| J1 | Ten solder pins at the native J1400 pad locations | Reuses the sLTA footprint for all four pairs, the center-tap supply, and the termination return. |
-| J2 | Harwin Gecko G125-MH11005L3P | Gives the harness a right-angle mating interface so the cable can exit along the board plane. |
-| T1–T4 | Bourns SM453229A-381N7Y, 1:1 transformers | Restores per-pair galvanic isolation and provides center taps for the existing PHY bias and cable-side termination. |
-| L1–L4 | Bourns SRF2012A-801Y common-mode chokes | Provides line-side common-mode filtering on each pair. |
-| R101–R104, C101 | 75 Ω, 1% per branch; 1 nF, 2 kV, X7R | Terminates cable-side common-mode signals through a shared node with a capacitive return to sLTA ground. |
-| H1–H2 | Insulated M1.4 supports (proposed) | Reuses the former MagJack shell-hole locations for mechanical support without bonding to the parent shield. |
+| J1 (P1–P10) | 10 × Mill-Max 5137-0-00-15-00-00-38-0 | Nail-head solder pins for the J1400 footprint |
+| J2 | Harwin G125-MV11005L1P | Straight locking Gecko with 3 mm solder tails |
+| T1–T4 | Bourns SM453229A-381N7Y | One isolation transformer per pair |
+| L1–L4 | Bourns SRF2012A-801Y | One cable-side common-mode choke per pair |
+| R101–R104, C101 | 4 × 75 Ω, 1% and 1 nF, 2 kV | Each cable-side center tap feeds a shared node through 75 Ω. C101 couples that node to sLTA ground. |
+| C102, C103 | 100 nF and 1 nF, respectively | Local PHY center-tap bypass |
 
-## PCB routing
+## Assembly and fit
 
-[![V3 PCB routing on front copper, the inner signal layer, and back copper, with pairs A through D color-coded](docs/v3-routing.svg)](docs/v3-routing.svg)
+The board measures **24.09 × 18.50 mm**. The finished thickness target at J2 is **1.60 ± 0.10 mm** for the locking barbs. The nominal gap to the sLTA is **2.50 mm**.
 
-The front layer carries most of the routing from the sLTA pins to the transformers. Pairs B and D use the inner signal layer (In2.Cu); the back layer shows the choke-to-Gecko fanout. The views share the same orientation so the vias and through-hole pads line up. Open the [KiCad layout](kicad/gecko-ethernet-breakout.kicad_pcb) to inspect the other nets and copper pours.
+The base layout groups the ten pins as J1. The [stock-pin KiCad project](variants/V3.2-vertical/stock-pins/kicad/gecko-ethernet-breakout.kicad_pro) and [assembly BOM](docs/v3-2-assembly-bom.csv) list them individually. P1 through P10 correspond directly to J1 pins 1 through 10. See the [pin map and fit model](variants/V3.2-vertical/stock-pins/README.md).
 
-## Review Links
+1. **Fit the pins to the daughterboard.** Seat the heads flat on the outward face, hold the pins square and solder from the underside. Leave the tails untrimmed. At the nominal gap, they project about 1.43 mm beyond the top of the 2.091 mm sLTA board.
+2. **Align the boards with power off.** The MagJack is J1400 on the sLTA PCB and J19 on its schematic. Match J1 pin 1 to J1400 pin 1. Engage both insulating guides through H1 and H2 and the corresponding sLTA shell holes **before any J1 pin enters the sLTA**. A reversed board puts a transformer winding across the PHY supply.
+3. **Secure and solder.** Use insulated M1.4 supports to maintain the gap. Solder the ten tails from the top of the sLTA. Check latch engagement, cable access, pin continuity and ground separation before applying power.
 
-1. **[Schematic](docs/v3-schematic.pdf):** Follow all four pairs from J1 to J2. Check pair polarity, transformer pin mapping, center taps, and ground separation. Use the native J1400 PCB pad numbers and the viewing convention on the schematic when checking the mating pinout.
-2. **[KiCad layout](kicad/gecko-ethernet-breakout.kicad_pcb):** Check the six-layer stackup, 100 Ω differential target, and pin transitions. The checked-in rules limit mismatch to 0.05 mm within each of twelve local pair sections. That check does not establish end-to-end skew or as-built impedance.
-3. **Mechanical fit:** The board is 24.09 × 18.50 mm with a proposed 2.5 mm board-to-board gap. Check underside clearance, latch access, and cable exit with the actual sLTA and mating harness.
+## Routing and verification
 
-**V3 is the design-review baseline, not a fabrication release.** KiCad 10.0.6 ERC and DRC reported zero violations, zero unconnected pads, and no schematic-to-PCB differences under the checked-in rules. Hardware verification is still open: continuity and pair mapping, isolation, as-built impedance, mating fit, and sustained 1000BASE-T traffic. The repository includes the native KiCad files, custom libraries, and simplified 3D models. [Revision notes](project-memory/README.md) document how V3 was selected.
+The six-layer PCB targets 100 Ω differential impedance. The front and back layers carry most of the Ethernet routing. Pairs B and D also use In2.Cu. The PHY center-tap supply stays on the sLTA side of the transformers.
+
+[![Six copper layers viewed from the outward face, with the four Ethernet pairs, center-tap supply and return planes color-coded](docs/v3-2-layers.png)](docs/v3-2-layers.png)
+
+The [KiCad rules](variants/V3.2-vertical/gecko-ethernet-breakout.kicad_dru) require 0.30 mm clearance between PHY-side and cable-side copper on each layer and limit length mismatch to 0.05 mm per differential pair section.
+
+Run the checks from the repository root with KiCad 10 and Python installed.
+
+```sh
+python tools/check.py --project-dir variants/V3.2-vertical
+```
+
+KiCad 10.0.6 reported no ERC or DRC violations, unconnected pads or schematic-to-PCB differences. All 32 nets and 78 pin assignments matched. The largest local mismatch was 0.0376 mm.
+
+**Prototype status.** Physical fit, manufactured impedance and sustained 1000BASE-T operation still need verification on hardware.

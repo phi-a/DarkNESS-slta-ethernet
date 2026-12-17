@@ -1,0 +1,34 @@
+{
+  "kicad": "10.0.6",
+  "source_pcb_sha256": "12c4027acff548ddf0432f32628ef60d6266c687836fa6298c17b2210cb97e83",
+  "quote_pcb_sha256": "e5a09c219af1419a6b0b06e542c4675e8a1a54461ee20bdfe9e5bbf39066b3b2",
+  "equivalent_gerbers_and_drills": [
+    "gecko-ethernet-breakout-F_Cu.gtl",
+    "gecko-ethernet-breakout-In1_Cu.g1",
+    "gecko-ethernet-breakout-In2_Cu.g2",
+    "gecko-ethernet-breakout-In3_Cu.g3",
+    "gecko-ethernet-breakout-In4_Cu.g4",
+    "gecko-ethernet-breakout-B_Cu.gbl",
+    "gecko-ethernet-breakout-F_Mask.gts",
+    "gecko-ethernet-breakout-B_Mask.gbs",
+    "gecko-ethernet-breakout-F_Paste.gtp",
+    "gecko-ethernet-breakout-B_Paste.gbp",
+    "gecko-ethernet-breakout-Edge_Cuts.gm1",
+    "gecko-ethernet-breakout-F_Silkscreen.gto",
+    "gecko-ethernet-breakout-B_Silkscreen.gbo",
+    "gecko-ethernet-breakout-NPTH.drl",
+    "gecko-ethernet-breakout-PTH.drl"
+  ],
+  "plot_comparison": "Ignore metadata and references. Top legend compared as exact strokes, arcs and flashes by aperture and polarity independent of drawing order.",
+  "same_netlist_after_ref_mapping": true,
+  "nets": 32,
+  "pin_assignments": 78,
+  "unchanged_smt_positions": true,
+  "j1_pin_positions_checked": 10,
+  "online_files": {
+    "gecko-ethernet-breakout.kicad_pcb": "e5a09c219af1419a6b0b06e542c4675e8a1a54461ee20bdfe9e5bbf39066b3b2",
+    "gecko-ethernet-breakout.kicad_pro": "3960ba52e30e059b4aef4815dbd152354916f3a2df2e799ae544defffbb9f2a6",
+    "gecko-ethernet-breakout.kicad_sch": "50088b05e1319d400d3ac196a1640b529ac0b65184f588021df95603e0cca7cf",
+    "BOM.csv": "b84b06006f3a32fa3c85b46aeb145275aa2802f46c0c300b88594dec7c383f90"
+  }
+}

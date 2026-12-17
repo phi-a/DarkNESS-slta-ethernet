@@ -1,0 +1,2 @@
+In2.Cu net / In3.Cu net / projected intersection in board mm
+Crossings: 0

@@ -1,0 +1,58 @@
+** Drc report for gecko-ethernet-breakout.kicad_pcb **
+** Created on 2026-12-15T20:23:54 **
+** Report includes: Errors, Warnings, Exclusions **
+
+** Found 11 DRC violations **
+[clearance]: Clearance violation (rule 'V3.2V PHY to cable copper' clearance 0.3300 mm; actual 0.3103 mm)
+    Rule: V3.2V PHY to cable copper; error
+    @(113.5200 mm, 104.7200 mm): Via [/P10_SLTA_GND] on F.Cu - B.Cu
+    @(114.2000 mm, 103.7500 mm): Pad 2 [/CABLE_TERM_STAR] of R102 on B.Cu
+[clearance]: Clearance violation (rule 'V3.2V PHY to cable copper' clearance 0.3300 mm; actual 0.3121 mm)
+    Rule: V3.2V PHY to cable copper; error
+    @(117.2720 mm, 113.7160 mm): PTH pad 10 [/P10_SLTA_GND] of J1
+    @(117.7000 mm, 114.8500 mm): Via [/LINE_CT_D] on F.Cu - B.Cu
+[clearance]: Clearance violation (rule 'V3.2V PHY to cable copper' clearance 0.3300 mm; actual 0.3121 mm)
+    Rule: V3.2V PHY to cable copper; error
+    @(117.2720 mm, 113.7160 mm): PTH pad 10 [/P10_SLTA_GND] of J1
+    @(117.7000 mm, 114.8500 mm): Via [/LINE_CT_D] on F.Cu - B.Cu
+[clearance]: Clearance violation (rule 'V3.2V PHY to cable copper' clearance 0.3300 mm; actual 0.3121 mm)
+    Rule: V3.2V PHY to cable copper; error
+    @(117.2720 mm, 113.7160 mm): PTH pad 10 [/P10_SLTA_GND] of J1
+    @(117.7000 mm, 114.8500 mm): Via [/LINE_CT_D] on F.Cu - B.Cu
+[clearance]: Clearance violation (rule 'V3.2V PHY to cable copper' clearance 0.3300 mm; actual 0.3121 mm)
+    Rule: V3.2V PHY to cable copper; error
+    @(117.2720 mm, 113.7160 mm): PTH pad 10 [/P10_SLTA_GND] of J1
+    @(117.7000 mm, 114.8500 mm): Via [/LINE_CT_D] on F.Cu - B.Cu
+[clearance]: Clearance violation (rule 'V3.2V PHY to cable copper' clearance 0.3300 mm; actual 0.3121 mm)
+    Rule: V3.2V PHY to cable copper; error
+    @(117.2720 mm, 113.7160 mm): PTH pad 10 [/P10_SLTA_GND] of J1
+    @(117.7000 mm, 114.8500 mm): Via [/LINE_CT_D] on F.Cu - B.Cu
+[clearance]: Clearance violation (rule 'V3.2V PHY to cable copper' clearance 0.3300 mm; actual 0.3121 mm)
+    Rule: V3.2V PHY to cable copper; error
+    @(117.2720 mm, 113.7160 mm): PTH pad 10 [/P10_SLTA_GND] of J1
+    @(117.7000 mm, 114.8500 mm): Via [/LINE_CT_D] on F.Cu - B.Cu
+[clearance]: Clearance violation (rule 'V3.2V PHY to cable copper' clearance 0.3300 mm; actual 0.3100 mm)
+    Rule: V3.2V PHY to cable copper; error
+    @(112.2400 mm, 105.4175 mm): Via [/MDI_B_N] on F.Cu - B.Cu
+    @(114.5500 mm, 106.0500 mm): Pad 2 [/CABLE_TERM_STAR] of C101 on B.Cu
+[clearance]: Clearance violation (rule 'V3.2V PHY to cable copper' clearance 0.3300 mm; actual 0.3100 mm)
+    Rule: V3.2V PHY to cable copper; error
+    @(112.9500 mm, 104.1250 mm): Track [/PHY_AVDD0_CT] on In3.Cu, length 4.2500 mm
+    @(112.3000 mm, 107.2500 mm): Via [/LINE_CT_B] on F.Cu - B.Cu
+[clearance]: Clearance violation (rule 'V3.2V PHY to cable copper' clearance 0.3300 mm; actual 0.3100 mm)
+    Rule: V3.2V PHY to cable copper; error
+    @(112.9500 mm, 104.1250 mm): Track [/PHY_AVDD0_CT] on In3.Cu, length 4.2500 mm
+    @(113.6000 mm, 107.2500 mm): Via [/CABLE_TERM_STAR] on F.Cu - B.Cu
+[clearance]: Clearance violation (rule 'V3.2V PHY to cable copper' clearance 0.3300 mm; actual 0.3220 mm)
+    Rule: V3.2V PHY to cable copper; error
+    @(117.2720 mm, 106.0960 mm): PTH pad 4 [/MDI_C_P] of J1
+    @(114.5500 mm, 106.0500 mm): Pad 2 [/CABLE_TERM_STAR] of C101 on B.Cu
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - None
+
+** End of Report **
