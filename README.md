@@ -1,5 +1,12 @@
 # DarkNESS sLTA Ethernet daughterboard
 
+## Current KiCad revision: V3.2V
+
+[Open the V3.2V KiCad 10 project](variants/V3.2-vertical/gecko-ethernet-breakout.kicad_pro) or see its [BOM](variants/V3.2-vertical/BOM.csv). V3.2V is the straight-locking bench candidate, with revised center-tap routing and two local bypass capacitors. The project includes its symbols, footprints, 3D models, and design rules. It is not a flight release.
+
+The rest of this page describes the original right-angle V3 baseline, which remains in [kicad/](kicad/).
+
+
 ## Purpose
 
 The DarkNESS detector readout board (sLTA) uses a MagJack that combines the Ethernet connector and magnetics. The payload harness needs to mate parallel to the board. A low-profile connector solves the fit problem, but it does not replace the MagJack’s isolation and filtering.
